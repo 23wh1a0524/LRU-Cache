@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at top left, #1f2933, transparent 40%),
+    radial-gradient(circle at bottom right, #0f766e, transparent 40%),
+    linear-gradient(135deg, #020617, #020617);
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#message {
+  margin: 12px 0;
+  font-size: 14px;
+  color: #64748b;            
+  text-align: center;
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  opacity: 0.9;
+}
+
+
+.app {
+  background: white;
+  padding: 30px;
+  width: 560px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+  text-align: center;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.capacity {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 15px;
+  align-items: center;
+}
+
+.capacity input {
+  width: 60px;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 110px;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #667eea;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #5a67d8;
+}
+
+.reset {
+  background: #e53e3e;
+}
+
+.reset:hover {
+  background: #c53030;
+}
+
+.status {
+  margin: 15px 0;
+  font-weight: bold;
+  min-height: 24px;
+}
+
+.cache-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.label {
+  font-weight: bold;
+  color: #555;
+}
+
+.cache {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.card {
+  width: 100px;
+  height: 75px;
+  background: linear-gradient(135deg, #0ea5a4, #22d3ee);
+  color: #022c22;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.35);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card {
+  animation: fadeIn 0.25s ease;
+}
+#status {
+  margin-top: 12px;
+}
+
+#commentBox {
+  margin-bottom: 18px;
+  font-size: 14px;
+  color: #64748b;
+}
+
+.controls {
+  margin-top: 10px;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.key {
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+.value {
+  font-size: 18px;
+  font-weight: 700;
+}
+

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LRU Cache Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>LRU Cache Visualizer</h1>
+    <!-- Capacity Control -->
+    <div class="capacity">
+      <span>Cache Capacity:</span>
+      <input type="number" id="capacityInput" value="3" min="1" />
+      <button onclick="setCapacity()">Set</button>
+      <button class="reset" onclick="resetCache()">Reset</button>
+    </div>
+    <div id="commentBox" class="comment-box">
+  Ready. Cache is empty.
+</div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <input type="number" id="keyInput" placeholder="Key" />
+      <input type="number" id="valueInput" placeholder="Value (PUT only)" />
+      <button onclick="putCache()">PUT</button>
+      <button onclick="getCache()">GET</button>
+    </div>
+
+    <!-- Status -->
+    <p id="status" class="status"></p>
+
+    <!-- Cache Display -->
+    <div class="cache-section">
+      <div class="label">LRU</div>
+      <div id="cacheContainer" class="cache"></div>
+      <div class="label">MRU</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
